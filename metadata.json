@@ -1,0 +1,6 @@
+{
+  "name": "QuantLayer",
+  "description": "A professional institutional quantitative research and strategy simulation platform with a sophisticated dark aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
